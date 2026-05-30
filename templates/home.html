@@ -1,0 +1,10 @@
+﻿{% extends 'base.html' %}
+{% load debug %}
+
+{% block content %}
+  {% for post in object_list %}
+    <div class="post-entry">
+      {{ post|as_dict }}
+    </div>
+  {% endfor %}
+{% endblock content %}
